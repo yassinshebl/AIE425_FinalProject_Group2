@@ -1,0 +1,39 @@
+# Ignore data and results contents (large files)
+SECTION1_Dimensionality_Reduction/data/*
+SECTION1_Dimensionality_Reduction/results/*
+SECTION2_DomainRecommender/data/*
+SECTION2_DomainRecommender/results/*
+
+# Keep the directories with .gitkeep
+!SECTION1_Dimensionality_Reduction/data/.gitkeep
+!SECTION1_Dimensionality_Reduction/results/.gitkeep
+!SECTION2_DomainRecommender/data/.gitkeep
+!SECTION2_DomainRecommender/results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env/
+.env/

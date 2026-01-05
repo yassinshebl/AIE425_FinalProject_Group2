@@ -1,0 +1,30 @@
+# Requirements for IRS Project - Recommender Systems
+# =====================================================
+
+# Core Scientific Computing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Visualization
+matplotlib>=3.4.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Sparse Matrix Operations
+scipy>=1.7.0
+
+# Standard Library (included with Python, no install needed):
+# - pickle (for serialization)
+# - os (for file operations)
+# - csv (for CSV handling)
+# - time (for timing)
+# - pathlib (for path operations)
+
+# =====================================================
+# Installation:
+#   pip install -r requirements.txt
+# 
+# Or with conda:
+#   conda install numpy pandas matplotlib scikit-learn scipy
+# =====================================================
